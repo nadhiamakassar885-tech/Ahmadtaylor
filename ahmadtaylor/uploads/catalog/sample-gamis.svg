@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" role="img" aria-label="Ilustrasi Gamis Elegan">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF4F3"/><stop offset="1" stop-color="#F1E6E4"/></linearGradient><linearGradient id="gamis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9915A"/><stop offset="1" stop-color="#9B7444"/></linearGradient></defs>
+<rect width="400" height="350" fill="url(#bg)"/><circle cx="320" cy="70" r="68" fill="#E9D8D4" opacity=".55"/>
+<path d="M170 60 L230 60 L262 80 L292 120 L270 152 L252 138 L280 292 Q200 312 120 292 L148 138 L130 152 L108 120 L138 80 Z" fill="url(#gamis)" stroke="#7E5D34" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M170 60 Q200 84 230 60" fill="none" stroke="#7E1826" stroke-width="3"/>
+<path d="M200 82 L200 300" stroke="#F3E5D0" stroke-width="1.8" stroke-dasharray="4 5"/>
+<path d="M148 138 Q200 152 252 138" fill="none" stroke="#F3E5D0" stroke-width="2"/>
+<path d="M130 270 Q200 288 270 270" fill="none" stroke="#7E1826" stroke-width="3"/>
+<circle cx="200" cy="120" r="4" fill="#F3E5D0"/><circle cx="200" cy="160" r="4" fill="#F3E5D0"/><circle cx="200" cy="200" r="4" fill="#F3E5D0"/>
+<text x="200" y="332" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#7E1826" letter-spacing="1">GAMIS ELEGAN</text>
+</svg>

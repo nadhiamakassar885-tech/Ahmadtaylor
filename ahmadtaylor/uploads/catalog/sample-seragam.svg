@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" role="img" aria-label="Ilustrasi Seragam">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF4F3"/><stop offset="1" stop-color="#F1E7E4"/></linearGradient></defs>
+<rect width="400" height="350" fill="url(#bg)"/><circle cx="330" cy="70" r="70" fill="#E8D5D2" opacity=".5"/>
+<path d="M156 66 L182 56 Q200 74 218 56 L244 66 L292 102 L272 150 L252 138 L252 284 L148 284 L148 138 L128 150 L108 102 Z" fill="#9B1E2F" stroke="#7E1826" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M182 56 L200 100 L218 56" fill="none" stroke="#D4A24C" stroke-width="3"/>
+<path d="M148 152 L252 152" stroke="#D4A24C" stroke-width="2.5"/>
+<path d="M148 278 L252 278" stroke="#D4A24C" stroke-width="2.5"/>
+<rect x="214" y="174" width="24" height="32" rx="4" fill="#D4A24C"/>
+<path d="M219 182 L233 182 M219 190 L233 190" stroke="#7E1826" stroke-width="1.8"/>
+<circle cx="200" cy="128" r="3" fill="#D4A24C"/><circle cx="200" cy="218" r="3" fill="#D4A24C"/>
+<text x="200" y="328" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#7E1826" letter-spacing="1">SERAGAM KOMUNITAS</text>
+</svg>

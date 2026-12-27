@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" role="img" aria-label="Ilustrasi Blouse Wanita">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF4F3"/><stop offset="1" stop-color="#F3E8E5"/></linearGradient><linearGradient id="blouse" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5E7E6"/><stop offset="1" stop-color="#E8D0CE"/></linearGradient></defs>
+<rect width="400" height="350" fill="url(#bg)"/><circle cx="65" cy="80" r="62" fill="#E9D7D4" opacity=".5"/>
+<path d="M168 62 Q200 96 232 62 L254 72 L294 118 L270 152 L250 138 L258 278 Q200 296 142 278 L150 138 L130 152 L106 118 L146 72 Z" fill="url(#blouse)" stroke="#C7A4A2" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M168 62 Q200 108 232 62" fill="none" stroke="#9B1E2F" stroke-width="2.5"/>
+<path d="M200 106 L200 286" stroke="#C7A4A2" stroke-width="1.8" stroke-dasharray="3 4"/>
+<path d="M150 140 Q200 158 250 140" fill="none" stroke="#D4A24C" stroke-width="2"/>
+<path d="M145 265 Q200 282 255 265" fill="none" stroke="#9B1E2F" stroke-width="2"/>
+<circle cx="200" cy="146" r="3.5" fill="#9B1E2F"/><circle cx="200" cy="182" r="3.5" fill="#9B1E2F"/><circle cx="200" cy="218" r="3.5" fill="#9B1E2F"/>
+<text x="200" y="328" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#7E1826" letter-spacing="1">BLOUSE WANITA</text>
+</svg>
